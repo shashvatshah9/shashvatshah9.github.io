@@ -13,6 +13,17 @@ I'm passionate and driven about software engineering, software architecture, and
   <summary>Personal and Academic Projects ⚙️</summary>
 <ol>
   <li>
+    <b>Monitors</b> — <a href="https://monitors-iota.vercel.app/">monitors-iota.vercel.app</a> <br/>
+    A free, open-data market terminal built on the idea that the best view of markets shouldn't be reserved for
+    people who can pay for a professional terminal. Most of what a trading desk looks at — futures curves, Treasury
+    auctions, CPI components, CFTC positioning, option chains, funding rates, prediction-market odds — is already
+    published free by the agencies and exchanges that produce it. What's missing is the work of collecting it, doing
+    the maths, and putting it side by side. Monitors does that work across Macro, Commodities, Events, Trading, and
+    Crypto, pulling straight from primary sources rather than aggregators, with its methods shown in the open on
+    every panel. The goal is to help an individual trader understand why a market is moving, not just that it moved,
+    and to make that evidence available to everyone rather than only to those who can afford a subscription.
+  </li>
+  <li>
     <b> Benchmarking and Training image classification model Resnet-18 on varying compute configurations </b> <br/>
     Developed a modified Resnet-18 using PyTorch without Batch Normalization layers, and trained it on the
     CIFAR10 dataset. The training was done using different machines on the NYU Greene super compute with
