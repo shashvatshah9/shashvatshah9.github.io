@@ -13,7 +13,7 @@ I'm passionate and driven about software engineering, software architecture, and
   <summary>Personal and Academic Projects ⚙️</summary>
 <ol>
   <li>
-    <b>Monitors</b> — <a href="https://monitors-iota.vercel.app/">monitors-iota.vercel.app</a> <br/>
+    <b>Monitors</b> — <a href="https://monitors4u.app/">monitors4u.app</a> <br/>
     A free, open-data market terminal built on the idea that the best view of markets shouldn't be reserved for
     people who can pay for a professional terminal. Most of what a trading desk looks at — futures curves, Treasury
     auctions, CPI components, CFTC positioning, option chains, funding rates, prediction-market odds — is already

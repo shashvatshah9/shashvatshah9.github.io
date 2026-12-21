@@ -60,8 +60,8 @@ defaults:
       author_profile: true
       read_time: true
       comments: false
-      share: true
-      related: true
+      share: false
+      related: false
       show_date: true
       show_categories: true
       show_tags: true
